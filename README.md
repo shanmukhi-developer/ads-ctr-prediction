@@ -24,6 +24,22 @@
 
 ---
 
+## Output Plots
+ 
+### ROC Curves — Model Comparison
+![ROC Curves](outputs/roc_curves.png)
+ 
+### SHAP Feature Importance
+![SHAP Importance](outputs/shap_importance.png)
+ 
+### Bidding Simulation
+![Bidding Simulation](outputs/bidding_simulation.png)
+ 
+### EDA — Dataset Overview
+![EDA](outputs/eda.png)
+
+---
+
 ## What This Project Does
 
 Click-Through Rate (CTR) prediction is the core ML problem in digital advertising.
@@ -43,9 +59,9 @@ This project builds the full pipeline — from raw data to a ranked, explainable
 ```
 ads-ctr-prediction/
 │
-├── ctr_prediction.py       # Complete pipeline (11 steps)
-├── requirements.txt        # Dependencies
-├── README.md               # This file
+├── ctr_prediction.py       
+├── requirements.txt       
+├── README.md              
 │
 └── outputs/                # Generated plots
     ├── eda.png             # Class distribution + missing values
@@ -183,16 +199,3 @@ In production, only K ads are shown per screen. Precision@K directly answers the
 | Business Translation | CTR scores → ranking → bidding → revenue logic |
 | Explainability | SHAP values, feature importance, impact direction |
 | Industry Benchmark | Criteo dataset used in academic + production research |
-
----
-
-## References
-
-- [Criteo Display Advertising Challenge (Kaggle 2014)](https://www.kaggle.com/c/criteo-display-ad-challenge)
-- [Predicting CTR at Scale — Facebook Research (2014)](https://research.fb.com/publications/practical-lessons-from-predicting-clicks-on-ads-at-facebook/)
-- [LightGBM Paper — Microsoft Research (NeurIPS 2017)](https://papers.nips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html)
-- [SHAP — Unified Model Interpretability (NeurIPS 2017)](https://arxiv.org/abs/1705.07874)
-
----
-
-*Built as part of an ML portfolio targeting Data Scientist roles in ads/recommendation systems.*

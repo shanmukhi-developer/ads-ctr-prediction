@@ -163,7 +163,7 @@ for f in os.listdir('outputs'):
 ### Option B — Local
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ads-ctr-prediction
+git clone https://github.com/shanmukhi-developer/ads-ctr-prediction
 cd ads-ctr-prediction
 pip install -r requirements.txt
 # Download dataset from Kaggle, place train.txt in dac/ folder
